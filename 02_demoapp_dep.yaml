@@ -4,7 +4,6 @@ metadata:
   labels:
     app: demoapp
   name: demoapp-dep
-  namespace: webhookns
 spec:
   replicas: 5
   selector:
