@@ -4,7 +4,6 @@ metadata:
   labels:
     app: demoapp
   name: demoapp-svc
-  namespace: webhookns
 spec:
   ports:
   - name: demoapp-ports
